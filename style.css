@@ -159,8 +159,14 @@ footer{
 
     .footer-inner{
         align-items: flex-start;
-        flex-direction: column;
+        flex-direction: row;
         gap: 12px;
         padding-block: 18px;
     }
+}
+
+.link-footer{
+    max-height: 80;
+    max-width: max-content;
+
 }
